@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlp-ldru"
+version = "0.1.0"
+description = "MLP-LDRU Experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "jax",
+    "jaxlib",
+    "dm-haiku",
+    "flax",
+    "chex",
+    "optax",
+    "tqdm",
+    "matplotlib",
+    "pandas",
+    "seaborn",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+nlp = [
+    "datasets",
+    "transformers",
+    "orbax-checkpoint",
+    "tensorboardX",
+]
+listops = [
+    "absl-py",
+    "grain",
+    "orbax-checkpoint",
+    "tensorboardX",
+]
+pytorch-baselines = [
+    "torch",
+    "einops",
+    "transformers",
+    "flash-linear-attention",
+]
+
+[tool.setuptools.packages.find]
+include = ["mlp_ldru*"]

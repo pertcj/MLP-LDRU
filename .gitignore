@@ -1,0 +1,48 @@
+# OS files
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Local datasets and generated evaluation data
+datasets/
+eval_data/
+train_data/
+test_data/
+experiments/**/listops_data/
+archive/
+
+# Experiment output directories
+/models/
+outputs/
+**/checkpoints/
+**/saved-models/
+**/tree-saved-models/
+mlp_ldru/eval/*results*/
+mlp_ldru/eval/**/comparison_plots/
+mlp_ldru/eval/mlp-ldru/
+mlp_ldru/eval/rt_mlp-ldru/
+
+# Generated artifacts
+*.out
+*.err
+*.log
+*.pkl
+*.pkl.gz
+*.gz
+*.tsv
+*.csv
+!experiments/rq1/b/listops_data/
+experiments/rq1/b/listops_data/*
+!experiments/rq1/b/listops_data/test/
+!experiments/rq1/b/listops_data/test/*.tsv
+events.out.tfevents.*
+checkpoint_*_metadata.json
+*.status.json
+*_tree_eval.json
+*_embeddings.json
